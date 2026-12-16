@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artistic Nest | Handmade Crafts &amp; Healthy Vegan Treats</title>
+
+  <!-- Google Fonts CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Animate.css CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+  <!-- AOS (Animate On Scroll) CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <!-- Internal CSS (small demonstration as required; main design lives in css/style.css) -->
+  <style>
+    .offer-banner {
+      background: linear-gradient(90deg, #F4EFE3, #EAF1E4, #F4EFE3);
+      color: #2C3E35;
+      padding: 9px 16px;
+      text-align: center;
+      font-size: 13.5px;
+      font-weight: 700;
+      border-bottom: 1px solid #E3DAC8;
+    }
+    .offer-banner button {
+      margin-left: 10px;
+      background: #8E4A30;
+      color: #FFFDF8;
+      border: none;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- Internal CSS + Inline JS demonstration banner -->
+  <div class="offer-banner">
+    <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+    Handcrafted in small batches with plastic-free biodegradable packaging.
+    <button type="button" onclick="alert('Use code NEST10 for 10% off your first custom handmade gift!')">
+      <i class="fa-solid fa-tag" aria-hidden="true"></i> Studio Offer
+    </button>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header>
+    <div class="wrap head">
+      <a class="logo" href="#top">
+        <img class="logo-img" src="images/logo.png" alt="Artistic Nest Logo">
+        <span>
+          <b>Artistic <em>Nest</em></b>
+          <small>Shaped by Nature &bull; Filled with Hearts</small>
+        </span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#studio"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Studio</a>
+        <a href="#items"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Items</a>
+        <a href="#gallery"><i class="fa-solid fa-images" aria-hidden="true"></i> Media</a>
+        <a href="#visit"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Visit</a>
+        <a href="#contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
+      </nav>
+
+      <!-- Add-on Task: User-controlled Background Music -->
+      <div class="music-control">
+        <audio id="backgroundMusic" loop>
+          <source src="audio/brand-theme.wav" type="audio/wav">
+          Your browser does not support the audio element.
+        </audio>
+        <button id="musicButton" class="music-btn" type="button" aria-label="Toggle background music">
+          <i class="fa-solid fa-music" aria-hidden="true"></i>
+          <span>Turn Music On</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- 1. Timely Good Morning / Afternoon / Evening / Night Card -->
+      <div class="greeting-card" id="greeting-card">
+        <div class="greeting-top">
+          <span class="greeting-icon" id="greeting-icon" aria-hidden="true">&#9728;&#65039;</span>
+          <span class="greeting-title" id="greeting">Welcome to Artistic Nest</span>
+          <span class="greeting-time" id="greeting-time"></span>
+        </div>
+        <p class="greeting-sub" id="greeting-sub"></p>
+      </div>
+
+      <!-- 2. Welcome Animation Message directly below the Good Morning timely message -->
+      <div class="welcome-animated-box animate__animated animate__fadeInUp animate__delay-1s" aria-live="polite">
+        <img class="welcome-gif" src="images/craft-sparkle.gif" alt="Animated golden nature sparkle">
+        <div class="welcome-text-wrap">
+          <span class="welcome-kicker">Welcome to Our Creative Sanctuary</span>
+          <p class="welcome-animate-msg">
+            Every brushstroke, woven thread, and cacao treat is crafted slowly with love for you and the Earth.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3. Brand-themed Animated SVG Illustration (Woven Basket, Terracotta Heart & Swaying Olive Leaves) -->
+      <div class="hero-svg-wrap" aria-hidden="true">
+        <svg class="brand-svg" viewBox="0 0 260 130" width="240" height="120" xmlns="http://www.w3.org/2000/svg">
+          <!-- Left Swaying Botanical Sprig -->
+          <g class="svg-leaf-left">
+            <path d="M72 104 C54 88, 45 64, 48 40" fill="none" stroke="#6B6340" stroke-width="2.2" stroke-linecap="round"/>
+            <ellipse cx="43" cy="54" rx="10" ry="4.5" transform="rotate(-35 43 54)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+            <ellipse cx="56" cy="64" rx="10" ry="4.5" transform="rotate(28 56 64)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+            <ellipse cx="46" cy="78" rx="11" ry="4.5" transform="rotate(-25 46 78)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+            <ellipse cx="62" cy="86" rx="9" ry="4" transform="rotate(20 62 86)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+          </g>
+
+          <!-- Right Swaying Botanical Sprig -->
+          <g class="svg-leaf-right">
+            <path d="M188 104 C206 88, 215 64, 212 40" fill="none" stroke="#6B6340" stroke-width="2.2" stroke-linecap="round"/>
+            <ellipse cx="217" cy="54" rx="10" ry="4.5" transform="rotate(35 217 54)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+            <ellipse cx="204" cy="64" rx="10" ry="4.5" transform="rotate(-28 204 64)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+            <ellipse cx="214" cy="78" rx="11" ry="4.5" transform="rotate(25 214 78)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+            <ellipse cx="198" cy="86" rx="9" ry="4" transform="rotate(-20 198 86)" fill="#EAF2E5" stroke="#6B6340" stroke-width="1.6"/>
+          </g>
+
+          <!-- Woven Basket Handle & Body -->
+          <path d="M88 64 C88 16, 172 16, 172 64" fill="none" stroke="#6B6340" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M88 64 C88 16, 172 16, 172 64" fill="none" stroke="#FFFDF8" stroke-width="1.6" stroke-dasharray="2 6" stroke-linecap="round"/>
+          <path d="M80 64 L180 64 L166 108 C150 116, 110 116, 94 108 Z" fill="#F8F3E6" stroke="#6B6340" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M85 78 Q130 86 175 78 M89 92 Q130 100 171 92" fill="none" stroke="#6B6340" stroke-width="1.6"/>
+          <path d="M108 65 L112 112 M130 65 L130 114 M152 65 L148 112" fill="none" stroke="#6B6340" stroke-width="1.5"/>
+
+          <!-- Pulsing Terracotta Heart -->
+          <path class="svg-heart" d="M130 58 C130 58, 112 46, 112 34 C112 27, 118 23, 124 23 C127.5 23, 130 25.5, 130 25.5 C130 25.5, 132.5 23, 136 23 C142 23, 148 27, 148 34 C148 46, 130 58, 130 58 Z" fill="#8E4A30"/>
+
+          <!-- Floating Golden Sparkles -->
+          <circle class="svg-sparkle s1" cx="95" cy="30" r="2.6" fill="#C99642"/>
+          <circle class="svg-sparkle s2" cx="168" cy="28" r="2.2" fill="#5F7A5E"/>
+          <circle class="svg-sparkle s3" cx="130" cy="12" r="2.4" fill="#8E4A30"/>
+        </svg>
+      </div>
+
+      <h1>Artistic <em>Nest</em></h1>
+      <!-- Inline CSS demonstration -->
+      <p class="tag" style="color: #8E4A30; letter-spacing: 0.4px;">
+        &ldquo;Shaped by Nature, Filled with Hearts, Specially Made it for You&rdquo;
+      </p>
+      <p class="hero-desc">
+        Handmade art, fine jewellery, thoughtful birthday gifts, natural decor, and healthy vegan treats &mdash; crafted simply, sustainably, and with care.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#items">
+          <i class="fa-solid fa-sparkles" aria-hidden="true"></i> Explore Our 6 Creations
+        </a>
+        <button class="btn btn-secondary" id="personaliseBtn" type="button">
+          <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Personalise Your Visit
+        </button>
+      </div>
+
+      <div class="personal-welcome" id="personal-welcome" hidden></div>
+
+      <p class="points">
+        <span><i class="fa-solid fa-leaf" aria-hidden="true"></i> 100% Natural &amp; Eco-Friendly</span>
+        <span><i class="fa-solid fa-heart" aria-hidden="true"></i> Customised to Your Story</span>
+        <span><i class="fa-solid fa-cake-candles" aria-hidden="true"></i> Wholesome Vegan Kitchen</span>
+      </p>
+    </section>
+
+    <!-- Layout 1: Three-Column Alignment Banner (CSS Grid Layout 1) -->
+    <section class="three-column" data-aos="fade-up" aria-label="Brand highlights">
+      <div class="left three-col-box">
+        <i class="fa-solid fa-seedling" aria-hidden="true"></i>
+        <div>
+          <strong>Earth-First Craft</strong>
+          <small>Recycled paper &amp; natural pigments</small>
+        </div>
+      </div>
+
+      <div class="middle three-col-box">
+        <!-- Animated SVG Botanical Divider -->
+        <svg class="svg-divider" viewBox="0 0 180 24" width="160" height="22" aria-hidden="true">
+          <line x1="8" y1="12" x2="72" y2="12" stroke="#8E4A30" stroke-width="1.5"/>
+          <polygon points="90,4 98,12 90,20 82,12" fill="#8E4A30"/>
+          <line x1="108" y1="12" x2="172" y2="12" stroke="#8E4A30" stroke-width="1.5"/>
+        </svg>
+        <p>Every order includes biodegradable wrapping &amp; a handwritten card.</p>
+      </div>
+
+      <div class="right three-col-box">
+        <button class="btn btn-outline" id="quoteBtn" type="button">
+          <i class="fa-solid fa-gift" aria-hidden="true"></i> Custom Gift Quote
+        </button>
+      </div>
+    </section>
+
+    <!-- Layout 2: Sidebar + Main Content + Right Panel (CSS Grid Layout 2) -->
+    <section id="studio" class="studio-section" data-aos="fade-up">
+      <h2>Crafted with Love, Kind to the Earth</h2>
+      <p class="sub">
+        Artistic Nest brings together slow handmade art, botanical home decor, and guilt-free vegan baking under one natural roof.
+      </p>
+
+      <div class="dashboard">
+        <!-- Left Sidebar -->
+        <aside class="sidebar panel-card">
+          <h3><i class="fa-solid fa-compass" aria-hidden="true"></i> Craft Pillars</h3>
+          <ul class="pillar-list">
+            <li><a href="#items"><i class="fa-solid fa-pencil" aria-hidden="true"></i> Cotton-Paper Art</a></li>
+            <li><a href="#items"><i class="fa-solid fa-palette" aria-hidden="true"></i> Earth Watercolours</a></li>
+            <li><a href="#items"><i class="fa-solid fa-gem" aria-hidden="true"></i> Brass &amp; Stone Jewellery</a></li>
+            <li><a href="#items"><i class="fa-solid fa-gift" aria-hidden="true"></i> Dried-Flower Gifts</a></li>
+            <li><a href="#items"><i class="fa-solid fa-spa" aria-hidden="true"></i> Clay &amp; Macrame</a></li>
+            <li><a href="#items"><i class="fa-solid fa-cookie-bite" aria-hidden="true"></i> Date-Sweetened Cakes</a></li>
+          </ul>
+          <div class="gif-badge">
+            <img src="images/botanical-heart.gif" alt="Animated Artistic Nest botanical heart">
+            <span>Made by hand, never rushed</span>
+          </div>
+        </aside>
+
+        <!-- Main Content: Story + Audio & Local Video -->
+        <div class="main-content panel-card">
+          <h3><i class="fa-solid fa-headphones" aria-hidden="true"></i> Studio Sound &amp; Process Reel</h3>
+          <p>
+            Listen to our calm studio chime while browsing, or watch our blooming nature reel inspired by the botanical colours we paint with.
+          </p>
+
+          <div class="media-block">
+            <label for="studioAudio"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> Studio Ambience Audio</label>
+            <audio id="studioAudio" controls>
+              <source src="audio/brand-theme.wav" type="audio/wav">
+              Your browser does not support the HTML5 audio element.
+            </audio>
+          </div>
+
+          <div class="media-block">
+            <label for="studioVideo"><i class="fa-solid fa-film" aria-hidden="true"></i> Nature Inspiration Reel</label>
+            <video id="studioVideo" controls poster="images/paintings.jpg">
+              <source src="videos/brand-intro.mp4" type="video/mp4">
+              Your browser does not support the HTML5 video element.
+            </video>
+          </div>
+        </div>
+
+        <!-- Right Panel: Studio Updates & Internal JS Demo -->
+        <aside class="right-panel panel-card">
+          <h3><i class="fa-solid fa-clock" aria-hidden="true"></i> Studio Notes</h3>
+          <div class="studio-stat">
+            <strong>Custom Lead Time</strong>
+            <span>3&ndash;5 days for portraits &amp; paintings</span>
+          </div>
+          <div class="studio-stat">
+            <strong>Vegan Kitchen</strong>
+            <span>Freshly baked on pre-order</span>
+          </div>
+          <div class="studio-stat">
+            <strong>Zero Plastic</strong>
+            <span>Kraft boxes &amp; cotton twine</span>
+          </div>
+          <!-- Internal JS Demonstration Button -->
+          <button class="btn btn-secondary btn-full" type="button" onclick="showStudioNote()">
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Care &amp; Storage Tip
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Layout 3: Responsive 6-Item Card Grid (CSS Grid Layout 3) -->
+    <section id="items">
+      <h2>Our 6 Handmade Creations</h2>
+      <p class="sub">Simple, earth-friendly, and thoughtfully customised for you.</p>
+
+      <div class="card-grid">
+        <article class="card" data-aos="fade-up">
+          <div class="card-img-wrap">
+            <img src="images/drawings.webp" alt="Customised Drawings">
+          </div>
+          <div class="card-body">
+            <h3>1. Customised Drawings</h3>
+            <p>Portrait or botanical sketch on recycled cotton paper.</p>
+            <div class="price">&#8377;2,099</div>
+            <button class="btn enquire" type="button" data-item="Customised Drawings">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enquire
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-img-wrap">
+            <img src="images/paintings.jpg" alt="Botanical Earth-Pigment Paintings">
+          </div>
+          <div class="card-body">
+            <h3>2. Paintings</h3>
+            <p>Natural earth-pigment watercolour, custom size.</p>
+            <div class="price">&#8377;3,799</div>
+            <button class="btn enquire" type="button" data-item="Paintings">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enquire
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-img-wrap">
+            <img src="images/jewellery.webp" alt="Handmade Fine Jewellery">
+          </div>
+          <div class="card-body">
+            <h3>3. Handmade Fine Jewellery</h3>
+            <p>Nickel-free brass, natural stones, plastic-free pouch.</p>
+            <div class="price">&#8377;1,849</div>
+            <button class="btn enquire" type="button" data-item="Handmade Fine Jewellery">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enquire
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="150">
+          <div class="card-img-wrap">
+            <img src="images/birthday.webp" alt="Birthday Gifts">
+          </div>
+          <div class="card-body">
+            <h3>4. Birthday Gifts</h3>
+            <p>Kraft gift box with dried flowers &amp; handwritten card.</p>
+            <div class="price">&#8377;2,949</div>
+            <button class="btn enquire" type="button" data-item="Birthday Gifts">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enquire
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-img-wrap">
+            <img src="images/decor.jpg" alt="Handmade Clay and Macrame Decorative Items">
+          </div>
+          <div class="card-body">
+            <h3>5. Decorative Items</h3>
+            <p>Clay trays, cotton macrame &amp; botanical frames.</p>
+            <div class="price">&#8377;2,349</div>
+            <button class="btn enquire" type="button" data-item="Decorative Items">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enquire
+            </button>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="250">
+          <div class="card-img-wrap">
+            <img src="images/cake.webp" alt="Healthy Vegan Chocolate Cake">
+          </div>
+          <div class="card-body">
+            <h3>6. Healthy Vegan Chocolate Cake</h3>
+            <p>100% vegan, date-sweetened dark cacao cake (500g).</p>
+            <div class="price">&#8377;2,699</div>
+            <button class="btn enquire" type="button" data-item="Healthy Vegan Chocolate Cake">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enquire
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <p class="note">All items include biodegradable packaging and a handwritten note.</p>
+    </section>
+
+    <!-- Brand Motion, GIFs & YouTube Tutorial Embed -->
+    <section id="gallery" data-aos="fade-up">
+      <h2>Inside Our Craft &amp; Inspiration</h2>
+      <p class="sub">Botanical motion badges, SVG craft emblems, and a relaxing watercolour tutorial.</p>
+
+      <div class="media-showcase">
+        <div class="gif-showcase panel-card">
+          <h3><i class="fa-solid fa-wand-sparkles" aria-hidden="true"></i> Brand Motion &amp; SVG Art</h3>
+          <div class="gif-row">
+            <div class="gallery-tile">
+              <img src="images/botanical-heart.gif" alt="Animated botanical heart emblem">
+              <span>Filled with Hearts</span>
+            </div>
+            <div class="gallery-tile">
+              <img src="images/craft-sparkle.gif" alt="Animated golden sun and leaves">
+              <span>Morning Sunbeam</span>
+            </div>
+            <div class="gallery-tile svg-tile">
+              <!-- Animated SVG Botanical Leaf Wreath -->
+              <svg class="svg-wreath" viewBox="0 0 96 96" width="84" height="84" aria-hidden="true">
+                <circle cx="48" cy="48" r="34" fill="none" stroke="#6B6340" stroke-width="2" stroke-dasharray="6 5"/>
+                <path d="M48 22 C60 34, 60 54, 48 70 C36 54, 36 34, 48 22 Z" fill="#EAF2E5" stroke="#5F7A5E" stroke-width="2"/>
+                <line x1="48" y1="24" x2="48" y2="72" stroke="#5F7A5E" stroke-width="1.6"/>
+              </svg>
+              <span>Botanical Crest</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Iframe 1: YouTube Embed -->
+        <div class="embed-card panel-card">
+          <h3><i class="fa-brands fa-youtube" aria-hidden="true"></i> Botanical Watercolour Inspiration</h3>
+          <div class="iframe-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/bs7DYcTMmfk"
+              title="Easy Botanical Watercolor Painting Tutorial"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Iframe 2: Studio Location Map (OpenStreetMap) -->
+    <section id="visit" data-aos="fade-up">
+      <h2>Visit Our Studio Corner</h2>
+      <p class="sub">Pick up custom gifts or fresh vegan cakes directly from our neighbourhood studio.</p>
+      <div class="map-card panel-card">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=77.5850%2C12.9650%2C77.6050%2C12.9800&amp;layer=mapnik"
+          title="Artistic Nest Studio Location Map"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" data-aos="fade-up">
+      <h2>Contact Us</h2>
+      <p class="sub">Tell us what you&rsquo;d like &mdash; we will reply within 1 day.</p>
+
+      <form id="contact-form">
+        <div class="row">
+          <div>
+            <label for="name">Your Name *</label>
+            <input id="name" required placeholder="Your name">
+          </div>
+          <div>
+            <label for="phone">Phone / WhatsApp</label>
+            <input id="phone" placeholder="Your phone number">
+          </div>
+        </div>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com">
+
+        <label for="item">Which item are you interested in?</label>
+        <select id="item">
+          <option>Customised Drawings</option>
+          <option>Paintings</option>
+          <option>Handmade Fine Jewellery</option>
+          <option>Birthday Gifts</option>
+          <option>Decorative Items</option>
+          <option>Healthy Vegan Chocolate Cake</option>
+          <option>Other</option>
+        </select>
+
+        <label for="msg">Your Message</label>
+        <textarea id="msg" placeholder="Example: I want a birthday gift for my sister..."></textarea>
+
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message
+          </button>
+          <button class="btn btn-outline" id="clearFormBtn" type="button">
+            <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Clear Form
+          </button>
+        </div>
+
+        <div class="success" id="ok">
+          <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+          Thank you! Your message has been noted. We will get back to you soon.
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Floating Back-to-Top Control -->
+  <a class="floating-top" href="#top" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </a>
+
+  <!-- Footer with Social Icons & Contact Details -->
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Artistic Nest Logo" width="42" height="42">
+        <div>
+          <strong>Artistic Nest</strong>
+          <p>&copy; <span id="year">2026</span> Artistic Nest &bull; Shaped by Nature, Filled with Hearts, Specially Made it for You</p>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+           onclick="return confirm('Open Artistic Nest on Instagram in a new tab?');" aria-label="Instagram">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:hello@artisticnest.in" aria-label="Email Artistic Nest">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+        </a>
+        <a href="#contact" aria-label="Message Studio">
+          <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Internal JavaScript (small demonstration as required; main logic lives in js/script.js) -->
+  <script>
+    function showStudioNote() {
+      alert("Studio Care Tip: Keep botanical watercolours out of direct harsh sunlight, and store our vegan cacao cake in an airtight glass jar for up to 5 days!");
+    }
+  </script>
+
+  <!-- AOS Library JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+
+  <!-- External JavaScript -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>
